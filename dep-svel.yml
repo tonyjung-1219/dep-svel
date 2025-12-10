@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
       - name: con-svel
-        image: 879405774439.dkr.ecr.ap-northeast-2.amazonaws.com/svel:1
+        image: 879405774439.dkr.ecr.ap-northeast-2.amazonaws.com/svel:2
 ---
 apiVersion: v1
 kind: Service
